@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    background: hsl(30, 38%, 92%);
+}
+h1 {
+    font-family: url(https://fonts.google.com/specimen/Fraunce);
+    font-weight: 700;
+    
+}
+p {
+    font-family: url(https://fonts.google.com/specimen/Montserrat);
+    font-weight: 550;
+    color: hsl(228, 12%, 48%);
+}
+.img1 {
+    display: none;
+}
+.main {
+    width: 335px;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    margin: 50px auto;
+    background: hsl(0, 0%, 100%);
+    border-radius: 20px;
+}
+.img {
+    width: calc(335px);
+    margin: 0.5px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.text {
+    margin: 28px 30px;
+}
+.introduction {
+    line-height: 1.5rem;
+}
+.price {
+    display: flex;
+    margin-bottom: 10px;
+}
+.button {
+    width: 285px;
+    background: hsl(158, 36%, 37%);
+    height: 50px;
+    text-align: center;
+    border-radius: 10px;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 0 auto;
+    margin-bottom: 30px;
+}
+@media(min-width: 765px){
+    .main {
+        display: flex;
+        width: 750px;
+        margin: 200px auto
+    }
+    .img {
+        display: none;
+    }
+    .img1 {
+        display: flex;
+        width: 350px;
+        border-bottom-left-radius: 20px;
+        border-top-left-radius: 20px;
+    }
+    .button {
+        margin: 20px 30px;
+        height: 60px;
+    }
+}
